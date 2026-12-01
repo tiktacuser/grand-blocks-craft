@@ -1,0 +1,1004 @@
+# Сгенерировано tools/osm_city.py из OpenStreetMap (© OpenStreetMap contributors, ODbL).
+# Названия вымышленные. point без высоты — плагин ставит её по земле. Поправить можно руками или /gbc pos.
+# Ключевые здания (банк для ограбления, пара магазинов) стоит проверить в игре и подвинуть point ко входу.
+regions:
+  bank_n14344201454:
+    type: bank
+    name: "Банк «Корал Капитал»"
+    world: world
+    min: [2388, -64, 2695]
+    max: [2401, 320, 2708]
+    point: [2402, 2716]
+    camera: true
+  bank_n13355947420:
+    type: bank
+    name: "Банк «Бэйфронт Траст»"
+    world: world
+    min: [2373, -64, 2993]
+    max: [2386, 320, 3006]
+    point: [2363, 3002]
+    camera: true
+  bank_w467880491:
+    type: bank
+    name: "Банк «Флорида Кредит»"
+    world: world
+    min: [2451, -64, 1871]
+    max: [2472, 320, 1928]
+    point: [2474, 1923]
+    camera: true
+  bank_n13355971984:
+    type: bank
+    name: "Банк «Атлантик Сейвингс»"
+    world: world
+    min: [2386, -64, 2939]
+    max: [2399, 320, 2952]
+    point: [2374, 2953]
+    camera: true
+  bank_n7524645291:
+    type: bank
+    name: "Банк «Пальметто»"
+    world: world
+    min: [2331, -64, 2880]
+    max: [2344, 320, 2893]
+    point: [2350, 2890]
+    camera: true
+  bank_n4845538427:
+    type: bank
+    name: "Банк «Флорида Кредит» №2"
+    world: world
+    min: [2478, -64, 2522]
+    max: [2491, 320, 2535]
+    point: [2476, 2535]
+    camera: true
+  bank_n4845539626:
+    type: bank
+    name: "Банк «Корал Капитал» №2"
+    world: world
+    min: [2432, -64, 2548]
+    max: [2445, 320, 2561]
+    point: [2439, 2554]
+    camera: true
+  bank_w467888601:
+    type: bank
+    name: "Банк «Бэйфронт Траст» №2"
+    world: world
+    min: [2056, -64, 1709]
+    max: [2089, 320, 1753]
+    point: [2064, 1701]
+    camera: true
+  bank_n5384777421:
+    type: bank
+    name: "Банк «Пальметто» №2"
+    world: world
+    min: [2691, -64, 1758]
+    max: [2704, 320, 1771]
+    point: [2710, 1751]
+    camera: true
+  bank_w435884069:
+    type: bank
+    name: "Банк «Атлантик Сейвингс» №2"
+    world: world
+    min: [47, -64, 1885]
+    max: [79, 320, 1932]
+    point: [45, 1911]
+    camera: true
+  bank_w1180266285:
+    type: bank
+    name: "Банк «Пальметто» №3"
+    world: world
+    min: [2320, -64, 1765]
+    max: [2335, 320, 1801]
+    point: [2310, 1773]
+    camera: true
+  bank_w436109429:
+    type: bank
+    name: "Банк «Бэйфронт Траст» №3"
+    world: world
+    min: [1770, -64, 2576]
+    max: [1794, 320, 2602]
+    point: [1804, 2586]
+    camera: true
+  bank_n14347669485:
+    type: bank
+    name: "Банк «Флорида Кредит» №3"
+    world: world
+    min: [2194, -64, 3485]
+    max: [2207, 320, 3498]
+    point: [2216, 3495]
+    camera: true
+  bank_n6055456412:
+    type: bank
+    name: "Банк «Корал Капитал» №3"
+    world: world
+    min: [24, -64, 2694]
+    max: [37, 320, 2707]
+    point: [43, 2693]
+    camera: true
+  bank_n5036098663:
+    type: bank
+    name: "Банк «Атлантик Сейвингс» №3"
+    world: world
+    min: [2353, -64, 1967]
+    max: [2366, 320, 1980]
+    point: [2321, 1967]
+    camera: true
+  bank_w436125650:
+    type: bank
+    name: "Банк «Флорида Кредит» №4"
+    world: world
+    min: [1729, -64, 3144]
+    max: [1763, 320, 3159]
+    point: [1746, 3142]
+    camera: true
+  bank_n6085553688:
+    type: bank
+    name: "Банк «Пальметто» №4"
+    world: world
+    min: [2459, -64, 1821]
+    max: [2472, 320, 1834]
+    point: [2472, 1832]
+    camera: true
+  bank_w671949120:
+    type: bank
+    name: "Банк «Корал Капитал» №4"
+    world: world
+    min: [2294, -64, 3326]
+    max: [2331, 320, 3385]
+    point: [2300, 3351]
+    camera: true
+  cars_n14331743485:
+    type: cars
+    name: "Автосалон «Оушен Моторс»"
+    world: world
+    min: [2103, -64, 2736]
+    max: [2116, 320, 2749]
+    point: [2115, 2737]
+    camera: true
+  cars_n13812236891:
+    type: cars
+    name: "Автосалон «Бэй Авто»"
+    world: world
+    min: [2295, -64, 701]
+    max: [2308, 320, 714]
+    point: [2302, 693]
+    camera: true
+  clothes_n11214375104:
+    type: clothes
+    name: "Бутик «Неон»"
+    world: world
+    min: [2214, -64, 2524]
+    max: [2227, 320, 2537]
+    point: [2226, 2521]
+  clothes_n7844732319:
+    type: clothes
+    name: "Бутик «Солнечный»"
+    world: world
+    min: [2811, -64, 1148]
+    max: [2824, 320, 1161]
+    point: [2807, 1140]
+  clothes_n11214375081:
+    type: clothes
+    name: "Бутик «Лагуна»"
+    world: world
+    min: [2189, -64, 2537]
+    max: [2202, 320, 2550]
+    point: [2177, 2553]
+  clothes_n11214375105:
+    type: clothes
+    name: "Бутик «Коралл»"
+    world: world
+    min: [2187, -64, 2586]
+    max: [2200, 320, 2599]
+    point: [2179, 2599]
+  clothes_w1179066273:
+    type: clothes
+    name: "Бутик «Бриз»"
+    world: world
+    min: [2113, -64, 2579]
+    max: [2125, 320, 2602]
+    point: [2125, 2622]
+  clothes_n11214375095:
+    type: clothes
+    name: "Бутик «Волна»"
+    world: world
+    min: [2213, -64, 2581]
+    max: [2226, 320, 2594]
+    point: [2211, 2620]
+  clothes_n7844732328:
+    type: clothes
+    name: "Бутик «Пальма»"
+    world: world
+    min: [2827, -64, 1254]
+    max: [2840, 320, 1267]
+    point: [2836, 1262]
+  clothes_w467892178:
+    type: clothes
+    name: "Бутик «Неон» №2"
+    world: world
+    min: [2318, -64, 1807]
+    max: [2335, 320, 1817]
+    point: [2317, 1838]
+  clothes_w1179066263:
+    type: clothes
+    name: "Бутик «Коралл» №2"
+    world: world
+    min: [2122, -64, 2541]
+    max: [2132, 320, 2557]
+    point: [2113, 2524]
+  clothes_w1179066269:
+    type: clothes
+    name: "Бутик «Волна» №2"
+    world: world
+    min: [2130, -64, 2579]
+    max: [2140, 320, 2601]
+    point: [2160, 2597]
+  clothes_w1179066265:
+    type: clothes
+    name: "Бутик «Солнечный» №2"
+    world: world
+    min: [2098, -64, 2541]
+    max: [2112, 320, 2555]
+    point: [2113, 2524]
+  clothes_n11214375086:
+    type: clothes
+    name: "Бутик «Пальма» №2"
+    world: world
+    min: [2211, -64, 2545]
+    max: [2224, 320, 2558]
+    point: [2226, 2521]
+  clothes_n6085573552:
+    type: clothes
+    name: "Бутик «Лагуна» №2"
+    world: world
+    min: [2278, -64, 1448]
+    max: [2291, 320, 1461]
+    point: [2291, 1443]
+  clothes_w1178593086:
+    type: clothes
+    name: "Бутик «Бриз» №2"
+    world: world
+    min: [2134, -64, 2526]
+    max: [2156, 320, 2556]
+    point: [2143, 2524]
+  clothes_n11214375100:
+    type: clothes
+    name: "Бутик «Неон» №3"
+    world: world
+    min: [2229, -64, 2542]
+    max: [2242, 320, 2555]
+    point: [2226, 2521]
+  food_n3045709877:
+    type: food
+    name: "Кафе «Сол Бистро»"
+    world: world
+    min: [2159, -64, 2886]
+    max: [2172, 320, 2899]
+    point: [2173, 2884]
+  food_w300499403:
+    type: food
+    name: "Кафе «Мохито»"
+    world: world
+    min: [2151, -64, 2904]
+    max: [2172, 320, 2917]
+    point: [2173, 2884]
+  food_n1813316250:
+    type: food
+    name: "Кафе «Кубанито»"
+    world: world
+    min: [2795, -64, 1291]
+    max: [2808, 320, 1304]
+    point: [2799, 1275]
+  food_n4235831897:
+    type: food
+    name: "Кафе «Тако Бэй»"
+    world: world
+    min: [2544, -64, 1438]
+    max: [2557, 320, 1451]
+    point: [2549, 1432]
+  food_n12173836113:
+    type: food
+    name: "Кафе «Арепа Хаус»"
+    world: world
+    min: [1784, -64, 1103]
+    max: [1797, 320, 1116]
+    point: [1807, 1119]
+  food_w300753330:
+    type: food
+    name: "Кафе «Лобстер Шек»"
+    world: world
+    min: [1603, -64, 2592]
+    max: [1614, 320, 2615]
+    point: [1601, 2595]
+  food_n7844732315:
+    type: food
+    name: "Кафе «Гриль 305»"
+    world: world
+    min: [2943, -64, 1404]
+    max: [2956, 320, 1417]
+    point: [2944, 1440]
+  food_w300463192:
+    type: food
+    name: "Кафе «Пальмира»"
+    world: world
+    min: [2643, -64, 2846]
+    max: [2658, 320, 2857]
+    point: [2665, 2822]
+  food_n6110274385:
+    type: food
+    name: "Кафе «Арепа Хаус» №2"
+    world: world
+    min: [1853, -64, 2420]
+    max: [1866, 320, 2433]
+    point: [1851, 2409]
+  food_n6575658885:
+    type: food
+    name: "Кафе «Гриль 305» №2"
+    world: world
+    min: [2675, -64, 20]
+    max: [2688, 320, 33]
+    point: [2691, 39]
+  food_n14131315975:
+    type: food
+    name: "Кафе «Кубанито» №2"
+    world: world
+    min: [2220, -64, 2594]
+    max: [2233, 320, 2607]
+    point: [2211, 2620]
+  food_n7844732306:
+    type: food
+    name: "Кафе «Тако Бэй» №2"
+    world: world
+    min: [2845, -64, 1198]
+    max: [2858, 320, 1211]
+    point: [2834, 1196]
+  food_n11214375109:
+    type: food
+    name: "Кафе «Сол Бистро» №2"
+    world: world
+    min: [2234, -64, 2539]
+    max: [2247, 320, 2552]
+    point: [2256, 2520]
+  food_n3949367532:
+    type: food
+    name: "Кафе «Пальмира» №2"
+    world: world
+    min: [279, -64, 169]
+    max: [292, 320, 182]
+    point: [290, 170]
+  food_n6933189191:
+    type: food
+    name: "Кафе «Мохито» №2"
+    world: world
+    min: [2981, -64, 2014]
+    max: [2994, 320, 2027]
+    point: [3001, 2035]
+  food_n13450634550:
+    type: food
+    name: "Кафе «Лобстер Шек» №2"
+    world: world
+    min: [2154, -64, 555]
+    max: [2167, 320, 568]
+    point: [2169, 575]
+  food_n8615496440:
+    type: food
+    name: "Кафе «Лобстер Шек» №3"
+    world: world
+    min: [2559, -64, 288]
+    max: [2572, 320, 301]
+    point: [2590, 298]
+  food_w436125444:
+    type: food
+    name: "Кафе «Мохито» №3"
+    world: world
+    min: [1492, -64, 331]
+    max: [1507, 320, 347]
+    point: [1507, 344]
+  food_n12173836110:
+    type: food
+    name: "Кафе «Сол Бистро» №3"
+    world: world
+    min: [2388, -64, 3204]
+    max: [2401, 320, 3217]
+    point: [2397, 3227]
+  food_n14433029611:
+    type: food
+    name: "Кафе «Гриль 305» №3"
+    world: world
+    min: [1920, -64, 1066]
+    max: [1933, 320, 1079]
+    point: [1958, 1058]
+  food_n14085790101:
+    type: food
+    name: "Кафе «Тако Бэй» №3"
+    world: world
+    min: [2648, -64, 2091]
+    max: [2661, 320, 2104]
+    point: [2629, 2112]
+  food_n5712856822:
+    type: food
+    name: "Кафе «Пальмира» №3"
+    world: world
+    min: [1536, -64, 1962]
+    max: [1549, 320, 1975]
+    point: [1557, 1966]
+  food_n14190528506:
+    type: food
+    name: "Кафе «Арепа Хаус» №3"
+    world: world
+    min: [1882, -64, 1108]
+    max: [1895, 320, 1121]
+    point: [1879, 1118]
+  food_n6010863676:
+    type: food
+    name: "Кафе «Кубанито» №3"
+    world: world
+    min: [2135, -64, 2700]
+    max: [2148, 320, 2713]
+    point: [2158, 2722]
+  food_n14419387298:
+    type: food
+    name: "Кафе «Кубанито» №4"
+    world: world
+    min: [2339, -64, 3283]
+    max: [2352, 320, 3296]
+    point: [2366, 3297]
+  food_n14411255718:
+    type: food
+    name: "Кафе «Тако Бэй» №4"
+    world: world
+    min: [2338, -64, 3243]
+    max: [2351, 320, 3256]
+    point: [2377, 3239]
+  food_n12684996473:
+    type: food
+    name: "Кафе «Мохито» №4"
+    world: world
+    min: [1589, -64, 3534]
+    max: [1602, 320, 3547]
+    point: [1587, 3562]
+  food_n11214375089:
+    type: food
+    name: "Кафе «Лобстер Шек» №4"
+    world: world
+    min: [2193, -64, 2595]
+    max: [2206, 320, 2608]
+    point: [2179, 2599]
+  food_n13461562301:
+    type: food
+    name: "Кафе «Сол Бистро» №4"
+    world: world
+    min: [2379, -64, 2657]
+    max: [2392, 320, 2670]
+    point: [2401, 2651]
+  food_n4235839089:
+    type: food
+    name: "Кафе «Пальмира» №4"
+    world: world
+    min: [2644, -64, 1428]
+    max: [2657, 320, 1441]
+    point: [2661, 1428]
+  food_n10959342065:
+    type: food
+    name: "Кафе «Арепа Хаус» №4"
+    world: world
+    min: [2191, -64, 586]
+    max: [2204, 320, 599]
+    point: [2178, 582]
+  food_n1025619350:
+    type: food
+    name: "Кафе «Гриль 305» №4"
+    world: world
+    min: [2440, -64, 1739]
+    max: [2453, 320, 1752]
+    point: [2446, 1756]
+  food_n5422777121:
+    type: food
+    name: "Кафе «Лобстер Шек» №5"
+    world: world
+    min: [2450, -64, 1570]
+    max: [2463, 320, 1583]
+    point: [2445, 1581]
+  food_w435389430:
+    type: food
+    name: "Кафе «Кубанито» №5"
+    world: world
+    min: [1458, -64, 3185]
+    max: [1493, 320, 3217]
+    point: [1491, 3193]
+  food_n7576264160:
+    type: food
+    name: "Кафе «Арепа Хаус» №5"
+    world: world
+    min: [1392, -64, 2667]
+    max: [1405, 320, 2680]
+    point: [1396, 2662]
+  food_n14085790201:
+    type: food
+    name: "Кафе «Тако Бэй» №5"
+    world: world
+    min: [2987, -64, 1404]
+    max: [3000, 320, 1417]
+    point: [2995, 1404]
+  food_w435375489:
+    type: food
+    name: "Кафе «Пальмира» №5"
+    world: world
+    min: [2269, -64, 1906]
+    max: [2277, 320, 1932]
+    point: [2276, 1934]
+  food_w435234020:
+    type: food
+    name: "Кафе «Гриль 305» №5"
+    world: world
+    min: [2155, -64, 3284]
+    max: [2197, 320, 3326]
+    point: [2181, 3279]
+  food_n1025685180:
+    type: food
+    name: "Кафе «Сол Бистро» №5"
+    world: world
+    min: [1645, -64, 2659]
+    max: [1658, 320, 2672]
+    point: [1666, 2657]
+  food_n6085571238:
+    type: food
+    name: "Кафе «Мохито» №5"
+    world: world
+    min: [1936, -64, 1204]
+    max: [1949, 320, 1217]
+    point: [1959, 1211]
+  fuel_w668934943:
+    type: fuel
+    name: "АЗС «Хайвэй 1»"
+    world: world
+    min: [1790, -64, 3139]
+    max: [1808, 320, 3157]
+    point: [1802, 3152]
+    camera: true
+  fuel_n6513260745:
+    type: fuel
+    name: "АЗС «Бэй Фьюэл»"
+    world: world
+    min: [376, -64, 1796]
+    max: [389, 320, 1809]
+    point: [384, 1807]
+    camera: true
+  fuel_n14382509978:
+    type: fuel
+    name: "АЗС «Оушен Ойл»"
+    world: world
+    min: [1731, -64, 2552]
+    max: [1744, 320, 2565]
+    point: [1741, 2553]
+    camera: true
+  fuel_w294615924:
+    type: fuel
+    name: "АЗС «Корал Гэс»"
+    world: world
+    min: [1396, -64, 2624]
+    max: [1408, 320, 2632]
+    point: [1396, 2621]
+    camera: true
+  fuel_w294615956:
+    type: fuel
+    name: "АЗС «Сансет Ойл»"
+    world: world
+    min: [1398, -64, 2607]
+    max: [1415, 320, 2618]
+    point: [1409, 2607]
+    camera: true
+  fuel_w1301079338:
+    type: fuel
+    name: "АЗС «Флэминго Гэс»"
+    world: world
+    min: [4, -64, 2081]
+    max: [12, 320, 2110]
+    point: [4, 2095]
+    camera: true
+  fuel_n13318127260:
+    type: fuel
+    name: "АЗС «Палм Петрол»"
+    world: world
+    min: [1787, -64, 2653]
+    max: [1800, 320, 2666]
+    point: [1789, 2662]
+    camera: true
+  fuel_w294617089:
+    type: fuel
+    name: "АЗС «Бэй Фьюэл» №2"
+    world: world
+    min: [69, -64, 2712]
+    max: [99, 320, 2737]
+    point: [56, 2722]
+    camera: true
+  garage_w463464159:
+    type: garage
+    name: "Паркинг «Ривер»"
+    world: world
+    min: [1615, -64, 1573]
+    max: [1672, 320, 1659]
+    point: [1682, 1621]
+  garage_w435530659:
+    type: garage
+    name: "Паркинг «Центральный»"
+    world: world
+    min: [2344, -64, 1121]
+    max: [2445, 320, 1205]
+    point: [2384, 1206]
+  garage_w300221115:
+    type: garage
+    name: "Паркинг «Бэйфронт»"
+    world: world
+    min: [2381, -64, 2384]
+    max: [2419, 320, 2425]
+    point: [2414, 2426]
+  garage_w119562107:
+    type: garage
+    name: "Паркинг «Центральный» №2"
+    world: world
+    min: [148, -64, -35]
+    max: [225, 320, 85]
+    point: [144, 24]
+  garage_w300210409:
+    type: garage
+    name: "Паркинг «Ривер» №2"
+    world: world
+    min: [2519, -64, 2960]
+    max: [2633, 320, 3023]
+    point: [2553, 3009]
+  garage_w435732805:
+    type: garage
+    name: "Паркинг «Бэйфронт» №2"
+    world: world
+    min: [1829, -64, 1248]
+    max: [1869, 320, 1334]
+    point: [1821, 1287]
+  garage_w467880493:
+    type: garage
+    name: "Паркинг «Бэйфронт» №3"
+    world: world
+    min: [2488, -64, 1850]
+    max: [2561, 320, 1926]
+    point: [2536, 1923]
+  garage_w119562626:
+    type: garage
+    name: "Паркинг «Ривер» №3"
+    world: world
+    min: [254, -64, 176]
+    max: [313, 320, 243]
+    point: [312, 227]
+  garage_w278834500:
+    type: garage
+    name: "Паркинг «Центральный» №3"
+    world: world
+    min: [1113, -64, 1849]
+    max: [1147, 320, 1893]
+    point: [1146, 1895]
+  garage_w467880481:
+    type: garage
+    name: "Паркинг «Ривер» №4"
+    world: world
+    min: [2427, -64, 1872]
+    max: [2454, 320, 1929]
+    point: [2420, 1919]
+  gym_n6264280022:
+    type: gym
+    name: "Спортзал «Бэй Фитнес»"
+    world: world
+    min: [2585, -64, 2156]
+    max: [2598, 320, 2169]
+    point: [2603, 2169]
+  gym_n14306754680:
+    type: gym
+    name: "Спортзал «Айрон Палм»"
+    world: world
+    min: [2256, -64, 2655]
+    max: [2269, 320, 2668]
+    point: [2288, 2663]
+  gym_n13606526501:
+    type: gym
+    name: "Спортзал «Маскл Бич»"
+    world: world
+    min: [2094, -64, 2772]
+    max: [2107, 320, 2785]
+    point: [2115, 2811]
+  gym_n6032653682:
+    type: gym
+    name: "Спортзал «Айрон Палм» №2"
+    world: world
+    min: [310, -64, 2698]
+    max: [323, 320, 2711]
+    point: [314, 2726]
+  gym_n12025637369:
+    type: gym
+    name: "Спортзал «Бэй Фитнес» №2"
+    world: world
+    min: [2976, -64, 1671]
+    max: [2989, 320, 1684]
+    point: [2966, 1697]
+  gym_w435807592:
+    type: gym
+    name: "Спортзал «Маскл Бич» №2"
+    world: world
+    min: [786, -64, 2615]
+    max: [840, 320, 2655]
+    point: [819, 2666]
+  gym_n12173836112:
+    type: gym
+    name: "Спортзал «Айрон Палм» №3"
+    world: world
+    min: [2320, -64, 2667]
+    max: [2333, 320, 2680]
+    point: [2306, 2666]
+  gym_w444351428:
+    type: gym
+    name: "Спортзал «Маскл Бич» №3"
+    world: world
+    min: [2275, -64, 300]
+    max: [2308, 320, 317]
+    point: [2282, 324]
+  hospital_w503485732:
+    type: hospital
+    name: "Больница «Св. Марии»"
+    world: world
+    min: [79, -64, 126]
+    max: [160, 320, 207]
+    point: [135, 176]
+  hospital_n6419637878:
+    type: hospital
+    name: "Больница «Санрайз»"
+    world: world
+    min: [43, -64, 1588]
+    max: [56, 320, 1601]
+    point: [49, 1604]
+  hospital_w435541446:
+    type: hospital
+    name: "Больница «Коралл Медикал»"
+    world: world
+    min: [377, -64, 1404]
+    max: [454, 320, 1483]
+    point: [430, 1480]
+  police_n367825335:
+    type: police
+    name: "Участок «Береговой»"
+    world: world
+    min: [1665, -64, 1317]
+    max: [1678, 320, 1330]
+    point: [1705, 1327]
+  police_n367825020:
+    type: police
+    name: "Участок «Южный»"
+    world: world
+    min: [2057, -64, 880]
+    max: [2070, 320, 893]
+    point: [2065, 906]
+  police_n367824529:
+    type: police
+    name: "Участок «Портовый»"
+    world: world
+    min: [2663, -64, 55]
+    max: [2676, 320, 68]
+    point: [2667, 67]
+  police_w436033314:
+    type: police
+    name: "Участок «Северный»"
+    world: world
+    min: [1575, -64, 1481]
+    max: [1629, 320, 1522]
+    point: [1562, 1518]
+  store_n6304803526:
+    type: store
+    name: "Магазин «Бодега Луна»"
+    world: world
+    min: [2459, -64, 3120]
+    max: [2472, 320, 3133]
+    point: [2463, 3114]
+    camera: true
+  store_n13318127261:
+    type: store
+    name: "Магазин «24/7 Пальма»"
+    world: world
+    min: [1709, -64, 2542]
+    max: [1722, 320, 2555]
+    point: [1726, 2552]
+    camera: true
+  store_w435528074:
+    type: store
+    name: "Магазин «Мини-маркет Бриз»"
+    world: world
+    min: [29, -64, 1019]
+    max: [56, 320, 1037]
+    point: [33, 1008]
+    camera: true
+  store_n13042935864:
+    type: store
+    name: "Магазин «Кейп Март»"
+    world: world
+    min: [1628, -64, 1056]
+    max: [1641, 320, 1069]
+    point: [1622, 1035]
+    camera: true
+  store_n11786634869:
+    type: store
+    name: "Магазин «Ла Эсквина»"
+    world: world
+    min: [2264, -64, 1655]
+    max: [2277, 320, 1668]
+    point: [2263, 1650]
+    camera: true
+  store_n6575658987:
+    type: store
+    name: "Магазин «Сол-и-Мар»"
+    world: world
+    min: [1992, -64, 2921]
+    max: [2005, 320, 2934]
+    point: [2002, 2915]
+    camera: true
+  store_w319425175:
+    type: store
+    name: "Магазин «Эль Сол»"
+    world: world
+    min: [1533, -64, 2437]
+    max: [1579, 320, 2525]
+    point: [1529, 2446]
+    camera: true
+  store_n6083165474:
+    type: store
+    name: "Магазин «Бодега Луна» №2"
+    world: world
+    min: [264, -64, 1800]
+    max: [277, 320, 1813]
+    point: [281, 1825]
+    camera: true
+  store_n4587214221:
+    type: store
+    name: "Магазин «Ла Эсквина» №2"
+    world: world
+    min: [435, -64, 2697]
+    max: [448, 320, 2710]
+    point: [466, 2717]
+    camera: true
+  store_n7844732308:
+    type: store
+    name: "Магазин «24/7 Пальма» №2"
+    world: world
+    min: [2793, -64, 1280]
+    max: [2806, 320, 1293]
+    point: [2799, 1275]
+    camera: true
+  store_n6082731801:
+    type: store
+    name: "Магазин «Кейп Март» №2"
+    world: world
+    min: [14, -64, 2131]
+    max: [27, 320, 2144]
+    point: [31, 2146]
+    camera: true
+  store_n4773221378:
+    type: store
+    name: "Магазин «Мини-маркет Бриз» №2"
+    world: world
+    min: [2543, -64, 1963]
+    max: [2556, 320, 1976]
+    point: [2546, 1939]
+    camera: true
+  store_n11600360549:
+    type: store
+    name: "Магазин «Сол-и-Мар» №2"
+    world: world
+    min: [1723, -64, 1107]
+    max: [1736, 320, 1120]
+    point: [1727, 1122]
+    camera: true
+  store_n6407983096:
+    type: store
+    name: "Магазин «Эль Сол» №2"
+    world: world
+    min: [733, -64, 2698]
+    max: [746, 320, 2711]
+    point: [749, 2690]
+    camera: true
+  store_w435517560:
+    type: store
+    name: "Магазин «Ла Эсквина» №3"
+    world: world
+    min: [1799, -64, 3135]
+    max: [1812, 320, 3147]
+    point: [1802, 3152]
+    camera: true
+  store_w435810077:
+    type: store
+    name: "Магазин «Бодега Луна» №3"
+    world: world
+    min: [149, -64, 490]
+    max: [236, 320, 586]
+    point: [179, 490]
+    camera: true
+  store_n13884695747:
+    type: store
+    name: "Магазин «Сол-и-Мар» №3"
+    world: world
+    min: [2515, -64, 171]
+    max: [2528, 320, 184]
+    point: [2519, 195]
+    camera: true
+  store_n6055472235:
+    type: store
+    name: "Магазин «24/7 Пальма» №3"
+    world: world
+    min: [1179, -64, 2676]
+    max: [1192, 320, 2689]
+    point: [1203, 2679]
+    camera: true
+  store_n14051631578:
+    type: store
+    name: "Магазин «Эль Сол» №3"
+    world: world
+    min: [2507, -64, 2002]
+    max: [2520, 320, 2015]
+    point: [2513, 2022]
+    camera: true
+  store_w467892168:
+    type: store
+    name: "Магазин «Кейп Март» №3"
+    world: world
+    min: [2318, -64, 1815]
+    max: [2336, 320, 1832]
+    point: [2317, 1838]
+    camera: true
+  store_w319426353:
+    type: store
+    name: "Магазин «Мини-маркет Бриз» №3"
+    world: world
+    min: [1993, -64, 2746]
+    max: [2034, 320, 2830]
+    point: [1989, 2768]
+    camera: true
+  store_n13042935861:
+    type: store
+    name: "Магазин «Ла Эсквина» №4"
+    world: world
+    min: [1608, -64, 1055]
+    max: [1621, 320, 1068]
+    point: [1622, 1035]
+    camera: true
+  store_w1357104615:
+    type: store
+    name: "Магазин «Кейп Март» №4"
+    world: world
+    min: [1792, -64, 3181]
+    max: [1871, 320, 3223]
+    point: [1796, 3197]
+    camera: true
+  store_n6085553396:
+    type: store
+    name: "Магазин «Мини-маркет Бриз» №4"
+    world: world
+    min: [2496, -64, 1542]
+    max: [2509, 320, 1555]
+    point: [2513, 1542]
+    camera: true
+  store_n6082731802:
+    type: store
+    name: "Магазин «Эль Сол» №4"
+    world: world
+    min: [14, -64, 2061]
+    max: [27, 320, 2074]
+    point: [29, 2058]
+    camera: true
+  store_n2294769837:
+    type: store
+    name: "Магазин «24/7 Пальма» №4"
+    world: world
+    min: [2695, -64, 1620]
+    max: [2708, 320, 1633]
+    point: [2702, 1628]
+    camera: true
+  store_n12718774473:
+    type: store
+    name: "Магазин «Бодега Луна» №4"
+    world: world
+    min: [2482, -64, 1649]
+    max: [2495, 320, 1662]
+    point: [2487, 1649]
+    camera: true

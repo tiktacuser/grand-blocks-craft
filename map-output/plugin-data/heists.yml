@@ -1,0 +1,72 @@
+# Крупные ограбления для банков из regions/osm.yml (сгенерировано tools/osm_city.py).
+# Описание всех ключей — в комментариях исходного heists.yml плагина. at: [x, z] — высота не важна.
+heists:
+  bank_n14344201454:
+    name: "Налёт на банк №1"
+    region: bank_n14344201454
+    min-reputation: 8
+    cooldown-minutes: 45
+    reward: {min: 9000, max: 16000}
+    duo-bonus: 0.3
+    clean-bonus: 0.25
+    max-crew: 2
+    min-scout: 2
+    guards: {min: 3, max: 6, health: 24, damage: 3.5}
+    code-length: 4
+    drill-seconds: 70
+    drill-seconds-gear: 40
+    gear: {quiet: 1200, loud: 2500}
+    waves: {every-seconds: 30, count: 3}
+    stars: {loud: 4, quiet-alarm: 3}
+    layout: builtin
+    scout:
+      - {name: "Кафе напротив", at: [2418, 2631], reveals: guards}
+      - {name: "Служебный вход", at: [2339, 2712], reveals: code_a}
+      - {name: "Парковка персонала", at: [2400, 2725], reveals: code_b}
+      - {name: "Переулок за углом", at: [2368, 2633], reveals: posts}
+  bank_n13355947420:
+    name: "Налёт на банк №2"
+    region: bank_n13355947420
+    min-reputation: 12
+    cooldown-minutes: 45
+    reward: {min: 12000, max: 21000}
+    duo-bonus: 0.3
+    clean-bonus: 0.25
+    max-crew: 2
+    min-scout: 2
+    guards: {min: 4, max: 7, health: 24, damage: 3.5}
+    code-length: 4
+    drill-seconds: 70
+    drill-seconds-gear: 40
+    gear: {quiet: 1200, loud: 2500}
+    waves: {every-seconds: 30, count: 3}
+    stars: {loud: 4, quiet-alarm: 3}
+    layout: builtin
+    scout:
+      - {name: "Кафе напротив", at: [2342, 2995], reveals: guards}
+      - {name: "Служебный вход", at: [2330, 3013], reveals: code_a}
+      - {name: "Парковка персонала", at: [2437, 2960], reveals: code_b}
+      - {name: "Переулок за углом", at: [2416, 3021], reveals: posts}
+  bank_w467880491:
+    name: "Налёт на банк №3"
+    region: bank_w467880491
+    min-reputation: 16
+    cooldown-minutes: 45
+    reward: {min: 15000, max: 26000}
+    duo-bonus: 0.3
+    clean-bonus: 0.25
+    max-crew: 2
+    min-scout: 2
+    guards: {min: 5, max: 8, health: 24, damage: 3.5}
+    code-length: 4
+    drill-seconds: 70
+    drill-seconds-gear: 40
+    gear: {quiet: 1200, loud: 2500}
+    waves: {every-seconds: 30, count: 3}
+    stars: {loud: 4, quiet-alarm: 3}
+    layout: builtin
+    scout:
+      - {name: "Кафе напротив", at: [2498, 1963], reveals: guards}
+      - {name: "Служебный вход", at: [2418, 1852], reveals: code_a}
+      - {name: "Парковка персонала", at: [2491, 1850], reveals: code_b}
+      - {name: "Переулок за углом", at: [2447, 1928], reveals: posts}
